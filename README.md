@@ -1,12 +1,18 @@
+<p align="center"><img src="assets/logo.svg" width="72" alt="theskill logo"></p>
+
 # theskill
 
-> **PT** — Um compilado de skills de polimento de software: processo, código, prosa, testes, commits e PR reviews — agora com a Big Skill **craftsmanship** v2.0.0 de Anti Vibe Coding (processo + código + prosa, com a metodologia do `obra/superpowers` fundida). O design visual virou skill completa no repo irmão [`design`](https://github.com/lucasgabrieldevgg/design).
->
+> The skill collection for polishing software — process, code, prose, tests, commits, reviews.
+
+[English](#english) · [Português](#português)
+
 > **EN** — A bundled skill collection for polishing software deliverables: process, code, prose, tests, commits, and PR reviews — now with the **craftsmanship** v2.0.0 big skill for Anti Vibe Coding (process + code + prose, merging `obra/superpowers`' methodology). Visual design became its own complete skill in the sibling [`design`](https://github.com/lucasgabrieldevgg/design) repo.
+>
+> **PT** — Um compilado de skills de polimento de software: processo, código, prosa, testes, commits e PR reviews — agora com a Big Skill **craftsmanship** v2.0.0 de Anti Vibe Coding (processo + código + prosa, com a metodologia do `obra/superpowers` fundida). O design visual virou skill completa no repo irmão [`design`](https://github.com/lucasgabrieldevgg/design).
 
 ---
 
-## 🇧🇷 Português
+## Português
 
 ### O que é
 
@@ -82,7 +88,7 @@ theskill/
 
 ---
 
-## 🇺🇸 English
+## English
 
 ### What it is
 
