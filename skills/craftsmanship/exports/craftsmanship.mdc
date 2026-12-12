@@ -1,7 +1,7 @@
 ---
 description: craftsmanship — anti-vibe coding: process, code, and prose. Apply when planning, building, debugging, testing, refactoring, reviewing, or polishing any code, docs, or commits, especially to remove AI tells. Visual design routes to the sibling `design` skill.
 globs:
-alwaysApply: true
+alwaysApply: false
 ---
 
 # craftsmanship (Cursor rules export)
