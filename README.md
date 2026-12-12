@@ -30,6 +30,8 @@
 2. Peça coisas como "plan and build this feature right", "this README sounds like AI, fix it", "tighten up this function", "review my PR", "are these tests any good", "write a commit message for these changes", ou "this code looks AI-generated, make it human" / "de-slop my code" (essas vão pro craftsmanship). Pedidos visuais ("fix the design", "make it look professional", "de-slop my app") roteiam pra skill irmã `design`.
 3. A skill raiz encaminha automaticamente para a sub-skill certa.
 
+> **⚠️ Aviso — download e execução de binário (impeccable):** na primeira execução, o launcher da sub-skill `impeccable` baixa um binário upstream de <https://github.com/pbakaus/impeccable/releases> e o executa. O download só é executado após verificação SHA-256 contra o arquivo `.sha256` oficial — se a verificação falhar ou não puder ser feita, o launcher recusa o binário (fail-closed) e não executa nada. Ao instalar esta skill, você aceita esse download-e-execução.
+>
 > **Disciplina de tokens:** cada `SKILL.md` é a única superfície always-load. Os references são carregados sob demanda pela tabela de roteamento — carregar tudo junto derrota o roteador e queima contexto com regras que a tarefa nem usa. Isso vale pro craftsmanship (4 references) e pro code-review (30+ arquivos por linguagem): leia o roteamento, carregue só o que a tarefa pede.
 
 ### Estrutura
@@ -104,6 +106,8 @@ theskill/
 2. Ask things like "plan and build this feature right", "this README sounds like AI, fix it", "tighten up this function", "review my PR", "are these tests any good", "write a commit message for these changes", or "this code looks AI-generated, make it human" / "de-slop my code" (those route to craftsmanship). Visual requests ("fix the design", "make it look professional", "de-slop my app") route to the sibling `design` skill.
 3. The root skill routes automatically to the right sub-skill.
 
+> **⚠️ Warning — binary download and execution (impeccable):** on first run, the `impeccable` sub-skill launcher downloads an upstream binary from <https://github.com/pbakaus/impeccable/releases> and executes it. The download only runs after SHA-256 verification against the official `.sha256` sidecar — if verification fails or cannot be performed, the launcher refuses the binary (fail-closed) and executes nothing. By installing this skill, you accept this download-and-execute behavior.
+>
 > **Token discipline:** each `SKILL.md` is the only always-load surface. Reference files load on demand via the routing table — loading everything at once defeats the router and burns context on rules the task never touches. Applies to craftsmanship (4 references) and code-review (30+ per-language files) alike: read the routing, load only what the work needs.
 
 ### Attribution & licensing
@@ -118,7 +122,7 @@ theskill/
 
 ## License
 
-MIT for original content (`theskill` root, `craftsmanship`, `code-impeccable`, `test-craft`, `commit-craft`). Sub-skills `impeccable`, `stop-slop`, and `code-review` retain their upstream licenses — see each sub-skill's `LICENSE.upstream`. `craftsmanship` merges upstream material that keeps its own licenses — see its `ATTRIBUTION.md`.
+MIT for original content — see [`LICENSE`](LICENSE) (`theskill` root, `craftsmanship`, `code-impeccable`, `test-craft`, `commit-craft`). Sub-skills `impeccable`, `stop-slop`, and `code-review` retain their upstream licenses — see each sub-skill's `LICENSE.upstream`. `craftsmanship` merges upstream material that keeps its own licenses — see its `ATTRIBUTION.md`.
 
 ## Contributing
 
