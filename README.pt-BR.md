@@ -7,7 +7,7 @@
 [English](README.md) · **Português (BR)**
 
 >
-> Um compilado de skills de polimento de software: processo, código, prosa, testes, commits e PR reviews — agora com a Big Skill **craftsmanship** v2.0.0 de Anti Vibe Coding (processo + código + prosa, com a metodologia do `obra/superpowers` fundida). O design visual virou skill completa no repo irmão [`design`](https://github.com/lucasgabrieldevgg/design).
+> Um compilado de skills de polimento de software: processo, código, prosa, testes, commits e PR reviews — agora com a Big Skill **craftsmanship** v2.0.0 de Anti Vibe Coding (processo + código + prosa, com a metodologia do `obra/superpowers` fundida). O design visual virou skill completa no repo irmão [`design`](https://github.com/lucsdevgg/design).
 
 ---
 
@@ -19,7 +19,7 @@
 
 | Sub-skill | Origem | Para que serve |
 | --- | --- | --- |
-| **craftsmanship** | Big Skill original deste repo (síntese) — **v2.0.0** | **Anti Vibe Coding em três tracks**: PROCESSO (loop brainstorm→plano→TDD→debug sistemático→review→verificação, fundido do `obra/superpowers` MIT — gates duros, iron laws), CÓDIGO (taxonomia de slop S1–S14, naming de domínio, comentários honestos) e PROSA/GIT (sem cadência de chatbot). O track de DESIGN (16 tropos, 4 arquétipos, craft de tipografia/motion) migrou pro repo irmão [`design`](https://github.com/lucasgabrieldevgg/design) pra ambas ficarem completas. Inclui export pro Cursor (`exports/craftsmanship.mdc`). Fontes: obra/superpowers, vibe-slop-detector, vibe-superkit, garden-skills, Pangram Labs + lineage de design no repo `design` (ver `skills/craftsmanship/ATTRIBUTION.md`). |
+| **craftsmanship** | Big Skill original deste repo (síntese) — **v2.0.0** | **Anti Vibe Coding em três tracks**: PROCESSO (loop brainstorm→plano→TDD→debug sistemático→review→verificação, fundido do `obra/superpowers` MIT — gates duros, iron laws), CÓDIGO (taxonomia de slop S1–S14, naming de domínio, comentários honestos) e PROSA/GIT (sem cadência de chatbot). O track de DESIGN (16 tropos, 4 arquétipos, craft de tipografia/motion) migrou pro repo irmão [`design`](https://github.com/lucsdevgg/design) pra ambas ficarem completas. Inclui export pro Cursor (`exports/craftsmanship.mdc`). Fontes: obra/superpowers, vibe-slop-detector, vibe-superkit, garden-skills, Pangram Labs + lineage de design no repo `design` (ver `skills/craftsmanship/ATTRIBUTION.md`). |
 | **impeccable** | [`pbakaus/impeccable`](https://github.com/pbakaus/impeccable) v4.5.2 (Apache 2.0) — por Paul Bakaus | Polimento de interfaces front-end: sites, dashboards, componentes, design systems, tipografia, spacing, motion, acessibilidade. Inclui 45 arquivos de referência e scripts de browser automation. |
 | **stop-slop** | [`hardikpandya/stop-slop`](https://github.com/hardikpandya/stop-slop) — por Hardik Pandya | Remover padrões de escrita típicos de IA: filler phrases, structures formulaicas, voice distante, em-dashes, hedges. |
 | **code-impeccable** | Original neste repo | Polimento de código sem mudar comportamento: nomes, dead code, estrutura, padrões idiomáticos, legibilidade. |
