@@ -1,6 +1,8 @@
 ---
 name: theskill
 description: "Polishing software deliverables — code, process, tests, prose, commits, PR reviews. Use to plan/build a feature the disciplined way (brainstorm, plan, TDD, debugging, review, verified completion); remove AI patterns from prose; polish code without changing behavior (naming, dead code, structure, idioms); write/audit tests (unit, integration, e2e, property-based); write commits, PR descriptions, release notes, changelogs; or review a PR (architecture, performance, security, quality). Also use for work that must not look AI-generated: 'anti vibe coding', 'remove AI tells', 'AI slop', 'make it look human' — route to craftsmanship. Visual design (UI, layout, typography, restyles) routes to the sibling 'design' skill. Trigger on any polishing intent, even vague: 'make this cleaner', 'this looks off', 'fix the writing', 'review my PR', 'tighten up the code', 'are these tests any good'. Routes to seven sub-skills: craftsmanship, impeccable, stop-slop, code-impeccable, code-review, test-craft, commit-craft."
+version: 1.1.0
+license: MIT for the synthesis; upstream content keeps its own licenses - see skills/craftsmanship/ATTRIBUTION.md
 ---
 
 # theskill — the quality toolkit
@@ -9,7 +11,7 @@ description: "Polishing software deliverables — code, process, tests, prose, c
 
 Three of the sub-skills (`impeccable`, `stop-slop`, `code-review`) are imported verbatim from their official upstream repositories — do not modify them in-place. `craftsmanship` is the flagship merged big skill (anti-vibe coding: process + code + prose). The remaining three (`code-impeccable`, `test-craft`, `commit-craft`) are original to this repo.
 
-**Visual design is a sibling repo.** As of craftsmanship v2.0.0, the design track lives in its own complete skill — [`lucasgabrieldevgg/design`](https://github.com/lucasgabrieldevgg/design) — carrying the banned-trope matrix, the structural fingerprint instrument, the five archetypes, typography/color/motion craft, the four design modes (DE-SLOP / CREATE / RESTYLE / STUDY), and the UI gates. Route "how it looks" work there; "how it's built and written" work stays here. The two skills are designed to run together on fullstack work.
+**Visual design is a sibling repo.** As of craftsmanship v2.0.0, the design track lives in its own complete skill — [`lucsdevgg/design`](https://github.com/lucsdevgg/design) — carrying the banned-trope matrix, the structural fingerprint instrument, the five archetypes, typography/color/motion craft, the four design modes (DE-SLOP / CREATE / RESTYLE / STUDY), and the UI gates. Route "how it looks" work there; "how it's built and written" work stays here. The two skills are designed to run together on fullstack work.
 
 ## Routing table
 

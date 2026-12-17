@@ -48,7 +48,7 @@ One-line Read first (artifact/audience/scene/stack — if you can't state it, yo
 
 ## Visual design
 
-UI tropes, archetypes, layout, typography/motion craft, and the UI gates live in the sibling **`design`** skill (lucasgabrieldevgg/design) — load it for how things look; this file governs how things are built and written.
+UI tropes, archetypes, layout, typography/motion craft, and the UI gates live in the sibling **`design`** skill (lucsdevgg/design) — load it for how things look; this file governs how things are built and written.
 
 ## Sources & attribution
 

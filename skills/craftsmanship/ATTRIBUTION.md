@@ -34,7 +34,7 @@ Not merged, and not uncredited: `skills/code-review` (upstream: `awesome-skills/
 
 ## The design track moved out (v2.0.0)
 
-The design references (`anti-slop-design.md`, `craft-details.md`, `design-sources.md`, and the UI gates from `quality-gates.md`) moved to the `design` repo (`lucasgabrieldevgg/design`) so both disciplines could be complete. That repo carries the full design lineage and credits: `wwewtech/anti-slop-design` (MIT), `shinewinsu/vibe-frontend-design`, Emil Kowalski's motion principles, `pbakaus/impeccable`'s design-side rules — plus five new sources merged there (`Nutlope/hallmark`, `oil-oil/oil-ui`, `xiaopu-ai/web-design`, `dominikmartn/nothing-design-skill`, `Gesso-Build/skills`). See that repo's ATTRIBUTION.md.
+The design references (`anti-slop-design.md`, `craft-details.md`, `design-sources.md`, and the UI gates from `quality-gates.md`) moved to the `design` repo (`lucsdevgg/design`) so both disciplines could be complete. That repo carries the full design lineage and credits: `wwewtech/anti-slop-design` (MIT), `shinewinsu/vibe-frontend-design`, Emil Kowalski's motion principles, `pbakaus/impeccable`'s design-side rules — plus five new sources merged there (`Nutlope/hallmark`, `oil-oil/oil-ui`, `xiaopu-ai/web-design`, `dominikmartn/nothing-design-skill`, `Gesso-Build/skills`). See that repo's ATTRIBUTION.md.
 
 ## Pointed sources (cataloged, not merged)
 

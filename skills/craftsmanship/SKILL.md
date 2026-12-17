@@ -13,7 +13,7 @@ AI-generated work fails that test in three predictable ways, and each has a trac
 
 **Load on demand.** This SKILL.md is the only always-load surface. The reference files route by task — loading all four at once defeats the router and burns context on rules the task never touches.
 
-**Visual design moved out.** The design track (banned tropes, archetypes, typography/motion craft, UI gates) now lives in its own complete skill: the `design` repo (`lucasgabrieldevgg/design`). When the task is about how an interface *looks* — "make it look professional", "this looks AI-generated", landing pages, restyles, UI audits — load that skill. When code and UI meet (the usual fullstack job), run both: `design` for the surface, this skill for everything under it.
+**Visual design moved out.** The design track (banned tropes, archetypes, typography/motion craft, UI gates) now lives in its own complete skill: the `design` repo (`lucsdevgg/design`). When the task is about how an interface *looks* — "make it look professional", "this looks AI-generated", landing pages, restyles, UI audits — load that skill. When code and UI meet (the usual fullstack job), run both: `design` for the surface, this skill for everything under it.
 
 ## The craft contract
 
